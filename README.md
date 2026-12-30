@@ -1,100 +1,65 @@
-## Projet 01 – Déploiement d'un serveur de fichiers centralisé avec Samba
-
-Domaine : Administration système Linux et réseau  
-Système serveur : Debian 12 / 13
-Poste client : Windows 10  
-Service : Samba (SMB/CIFS)  
-Statut : Projet réalisé et testé
+# Projet 01 – Déploiement d'un serveur de fichiers centralisé avec Samba
 
 ## 1. Présentation du projet
 
-Ce projet consiste à déployer un serveur de fichiers centralisé sous Debian 12 à l'aide du service Samba, afin de permettre aux utilisateurs Windows 10 d'accéder aux ressources partagées sur le réseau local.
+Déploiement d'un serveur de fichiers centralisé sous Debian 12 avec Samba (SMB/CIFS), permettant à plusieurs utilisateurs Windows 10 d'accéder à des ressources partagées sur un réseau local.
 
-L'infrastructure a été conçue pour une entreprise disposant de plusieurs services : Comptabilité, Ressources humaines et Direction.
+L'objectif est de mettre en place une infrastructure de partage de fichiers organisée par département, avec une gestion des utilisateurs, des groupes et des permissions d'accès.
 
-## 2. Objectifs
+## 2. Environnement technique
 
-- Centraliser les documents de l'entreprise.
-- Créer et administrer les utilisateurs et groupes Linux.
-- Organiser les espaces de stockage par département.
-- Contrôler les accès aux dossiers partagés.
-- Permettre l'accès aux ressources depuis Windows 10.
-- Sécuriser les partages grâce à l'authentification des utilisateurs.
+- Serveur : Debian 12
+- Client : Windows 10
+- Virtualisation : VMware Workstation
+- Service : Samba (SMB/CIFS)
+- Réseau : LAN privé
+- Adresse IP du serveur : 192.168.10.20
 
-## 3. Architecture technique
+## 3. Architecture des partages
 
-| Équipement |        Rôle         |
-| Debian 12  | Serveur de fichiers |
-| Windows 10 |    Poste client     |
-| Samba      | Service de partage réseau |
-| VMware / réseau local | Environnement de laboratoire |
-
-## 4. Organisation des ressources
-
-Trois espaces de partage ont été mis en place :
+Trois départements sont concernés :
 
 - Comptabilité
 - Ressources humaines (RH)
 - Direction
 
-Chaque espace est associé à un groupe Linux correspondant.
+Chaque département dispose de son propre dossier partagé et d'un contrôle d'accès basé sur les utilisateurs et les groupes Linux/Samba.
 
-## 5. Technologies et outils utilisés
+## 4. Travaux réalisés
 
-- Debian GNU/Linux 12
-- Samba
-- SMB/CIFS
-- Windows 10
-- VMware Workstation
-- Gestion des utilisateurs et groupes Linux
-- Permissions Linux : chmod et chown
-- Configuration des services avec systemctl
-
-## 6. Sécurité et gestion des permissions
-
-Les mécanismes suivants ont été mis en place :
-
-- Création des utilisateurs Linux.
-- Création des groupes correspondant aux départements.
-- Association des utilisateurs à leurs groupes principaux.
-- Création des comptes d'authentification Samba.
-- Attribution des propriétaires et groupes aux répertoires.
+- Installation et configuration du service Samba.
+- Configuration du fichier `/etc/samba/smb.conf`.
+- Création des utilisateurs et groupes Linux.
+- Gestion des comptes utilisateurs Samba.
+- Création des répertoires partagés.
 - Configuration des permissions Linux.
-- Restriction des accès avec la directive `valid users`.
-- Désactivation de l'accès invité avec `guest ok = no`.
-
-## 7. Tests et validation
-
-Les tests suivants ont été effectués :
-
-- Vérification de la connectivité entre Debian et Windows 10.
-- Vérification du fonctionnement du service Samba.
+- Restriction des accès selon les groupes autorisés.
 - Vérification de la configuration avec `testparm`.
-- Authentification des utilisateurs depuis Windows 10.
-- Accès aux dossiers partagés depuis l'explorateur Windows.
-- Création de dossiers et de fichiers.
-- Vérification des restrictions d'accès entre les départements.
+- Vérification du service Samba.
+- Tests de connexion et de partage depuis Windows 10.
 
-## 8. Bénéfices pour l'entreprise
+## 5. Résultats obtenus
 
-- Centralisation des documents professionnels.
-- Amélioration de la collaboration entre employés.
-- Contrôle des accès aux informations sensibles.
-- Administration simplifiée des ressources partagées.
-- Réduction des accès non autorisés aux documents.
+Le serveur Samba fonctionne correctement.
 
-## 9. Compétences développées
+Les utilisateurs autorisés peuvent accéder aux ressources partagées depuis l'explorateur de fichiers Windows 10, selon les permissions définies.
 
-- Administration système Debian 12.
-- Installation et configuration de Samba.
-- Gestion des utilisateurs et groupes Linux.
-- Gestion des permissions et droits d'accès.
-- Administration des partages réseau.
-- Interopérabilité entre Linux et Windows.
+Les tests de création et de manipulation de fichiers ont été réalisés.
 
-## 10. Auteur
-## NGomaMarc
-Projet personnel réalisé dans le cadre de mon apprentissage pratique en administration système et réseau.
+## 6. Documentation et preuves techniques
 
-## Portfolio technique : GitHub  
-## Environnement de réalisation : Debian 12 et Windows 10.
+Les captures d'écran du déploiement et des tests sont disponibles dans le dossier `captures/`.
+
+La documentation complémentaire est disponible dans le dossier `documentation/`.
+
+## 7. Compétences développées
+
+- Administration système Linux Debian.
+- Administration des utilisateurs et groupes.
+- Gestion des permissions Linux.
+- Administration du service Samba.
+- Partage de fichiers en réseau.
+- Diagnostic et dépannage réseau.
+- Gestion des accès aux ressources partagées.
+
+**Statut : Projet réalisé et testé.**
