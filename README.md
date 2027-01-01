@@ -62,4 +62,10 @@ La documentation complémentaire est disponible dans le dossier `documentation/`
 - Diagnostic et dépannage réseau.
 - Gestion des accès aux ressources partagées.
 
+## 8. Illustrations du projet
+
+### Configuration réseau du serveur Debian
+
+![Configuration réseau](captures/01-Configuration-reseau-debian.PNG)
+
 **Statut : Projet réalisé et testé.**
