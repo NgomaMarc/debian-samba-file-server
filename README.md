@@ -68,4 +68,32 @@ La documentation complémentaire est disponible dans le dossier `documentation/`
 
 ![Configuration réseau](captures/01-Configuration-reseau-debian.PNG)
 
+### Démarrage du service Samba
+
+![Service Samba](captures/02-service-samba.png.PNG)
+
+### Vérification de la configuration Samba
+
+![Testparm 1](captures/03-Resultat de testparm-1er-capture.PNG)
+
+![Testparm 2](captures/04-Resultat de testpar-2eme-capture.PNG)
+
+### Configuration des partages
+
+![Partages Samba](captures/05-Configurations des partages les sections Compta RH et Direction.PNG)
+
+### Gestion des utilisateurs Samba
+
+![Utilisateurs Samba](captures/06-Utilisateurs Samba.PNG)
+
+### Gestion des permissions Linux
+
+![Permissions Linux](captures/07-Dossiers et permissions Linux.PNG)
+
+### Accès depuis Windows 10
+
+![Accès Windows 10](captures/08-Accès depuis Windows 10 1ere captures.PNG)
+
+![Test accès Windows 10](captures/09-Accès depuis Windows 10 2eme captures.PNG)
+
 **Statut : Projet réalisé et testé.**
