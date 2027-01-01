@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="captures/README Infographique Samba Debian 12"
+  <img src="captures/couverture-projet-samba.png"
        alt="Projet Samba Debian 12"
        width="100%">
 </p>
