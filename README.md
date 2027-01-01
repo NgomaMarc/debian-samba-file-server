@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="captures/couverture-projet-samba.png"
+       alt="Projet Samba Debian 12"
+       width="100%">
+</p>
+
 # Projet 01 – Déploiement d'un serveur de fichiers centralisé avec Samba
 
 ## 1. Présentation du projet
