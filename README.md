@@ -74,26 +74,26 @@ La documentation complémentaire est disponible dans le dossier `documentation/`
 
 ### Vérification de la configuration Samba
 
-![Testparm 1](captures/03-Resultat de testparm-1er-capture.PNG)
+![Testparm 1](captures/03-Resultat%20de%20testparm-1er-capture.PNG)
 
-![Testparm 2](captures/04-Resultat de testpar-2eme-capture.PNG)
+![Testparm 2](captures/04-Resultat%20de%20testpar-2eme-capture.PNG)
 
 ### Configuration des partages
 
-![Partages Samba](captures/05-Configurations des partages les sections Compta RH et Direction.PNG)
+![Partages Samba](captures/05-Configurations%20des%20partages%20les%20sections%20Compta%20RH%20et%20Direction.PNG)
 
 ### Gestion des utilisateurs Samba
 
-![Utilisateurs Samba](captures/06-Utilisateurs Samba.PNG)
+![Utilisateurs Samba](captures/06-Utilisateurs%20Samba.PNG)
 
 ### Gestion des permissions Linux
 
-![Permissions Linux](captures/07-Dossiers et permissions Linux.PNG)
+![Permissions Linux](captures/07-Dossiers%20et%20permissions%20Linux.PNG)
 
 ### Accès depuis Windows 10
 
-![Accès Windows 10](captures/08-Accès depuis Windows 10 1ere captures.PNG)
+![Accès Windows 10](captures/08-Accès%20depuis%20Windows%2010%201ere%20captures.PNG)
 
-![Test accès Windows 10](captures/09-Accès depuis Windows 10 2eme captures.PNG)
+![Test accès Windows 10](captures/09-Accès%20depuis%20Windows%2010%202eme%20captures.PNG)
 
 **Statut : Projet réalisé et testé.**
